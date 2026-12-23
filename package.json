@@ -1,6 +1,6 @@
 {
   "name": "kxco-pq-sdk",
-  "version": "2.4.4",
+  "version": "2.4.5",
   "description": "Post-quantum institution identity: issue ML-DSA-87 and ML-DSA-65 credentials to your users and verify the whole chain offline. HSM-backed signing, every signature written to a tamper-evident audit log, and anchoring on Armature L1, verified in consensus.",
   "keywords": [
     "post-quantum",
@@ -77,7 +77,8 @@
   },
   "scripts": {
     "test": "node --test --test-timeout=30000 test/identity.test.js test/property.test.js test/ml-dsa-87.test.js",
-    "evidence": "node scripts/build-evidence.mjs"
+    "evidence": "node scripts/build-evidence.mjs",
+    "lint": "eslint ."
   },
   "funding": "https://kxco.ai",
   "publishConfig": {
@@ -85,6 +86,9 @@
     "access": "public"
   },
   "devDependencies": {
-    "fast-check": "5.0.1"
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "fast-check": "5.0.1",
+    "globals": "^17.15.1"
   }
 }
