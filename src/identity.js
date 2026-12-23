@@ -254,7 +254,7 @@ export class KxcoIdentity {
   // ── Factory: institution identity ────────────────────────────────────────
 
   static async create({ keypair, hsm, label, auditLog, chain, metadataUrl, alg } = {}) {
-    let kid, kp = null, hsmRef = null, hsmLabel = null
+    let kid, kp, hsmRef = null, hsmLabel = null
 
     // `alg` picks the parameter set for a key made here, and defaults to
     // ML-DSA-87. A keypair brought in decides its own set, and an `alg` that

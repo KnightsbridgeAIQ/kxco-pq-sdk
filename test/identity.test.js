@@ -349,7 +349,7 @@ test('AuditedHsm: keygen, sign, deleteKey are logged', async () => {
   const aHsm   = new AuditedHsm(hsm, log)
 
   await aHsm.keygen('my-key', 'ml-dsa-65')
-  const { publicKey } = await aHsm.getPublicKey('my-key')
+  await aHsm.getPublicKey('my-key')
   await aHsm.sign('my-key', new Uint8Array([1, 2, 3]))
   await aHsm.deleteKey('my-key')
 
