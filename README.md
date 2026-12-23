@@ -10,6 +10,7 @@
 [![license](https://img.shields.io/badge/license-Apache--2.0-blue)](./LICENSE)
 [![node](https://img.shields.io/node/v/kxco-pq-sdk.svg)](https://nodejs.org)
 [![CI](https://github.com/KnightsbridgeAIQ/kxco-pq-sdk/actions/workflows/ci.yml/badge.svg)](https://github.com/KnightsbridgeAIQ/kxco-pq-sdk/actions/workflows/ci.yml)
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18608/badge)](https://www.bestpractices.dev/projects/18608)
 
 Institution identity layer for the KXCO stack: ML-DSA-87 and ML-DSA-65 hierarchical credentials, HSM-backed signing, and optional on-chain anchoring via Armature L1.
 
