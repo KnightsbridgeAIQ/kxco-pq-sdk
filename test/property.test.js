@@ -13,7 +13,7 @@
 
 import { test, mock } from 'node:test'
 import assert from 'node:assert/strict'
-import fc from 'fast-check'
+import * as fc from 'fast-check'
 import { KxcoIdentity, mlDsa, fingerprint } from '../src/index.js'
 
 // Every case signs at least once, so the run counts stay modest.
@@ -75,8 +75,8 @@ async function enrol(m, opts) {
 const verifyChain = (envelope, credential, institutionPublicKey = INSTITUTION.publicKey) =>
   KxcoIdentity.verifyChain({ envelope, credential, institutionPublicKey })
 
-test('the harness fails a property that is false', () => {
-  assert.throws(() => fc.assert(fc.property(fc.integer(), (n) => n + 1 === n), { numRuns: 10 }))
+test('the harness fails a property that is false', async () => {
+  await assert.rejects(fc.assert(fc.property(fc.integer(), (n) => n + 1 === n), { numRuns: 10 }))
 })
 
 test('issue then verifyChain: any credential verifies offline, through JSON, with any data its holder signs', async () => {
